@@ -1,4 +1,5 @@
-package PACKAGE_NAME;
-
 public class FlavorTextEntry {
+    String flavor_text;
+    Language language;
+
 }

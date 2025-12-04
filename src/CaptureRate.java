@@ -1,4 +1,3 @@
-package PACKAGE_NAME;
-
 public class CaptureRate {
+    int capture_rate;
 }
